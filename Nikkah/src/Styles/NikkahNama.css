@@ -1,0 +1,22 @@
+#nikkah_nama_form{
+    display: flex;
+    flex-direction: row;
+}
+/* ----------- */
+
+#nikkah_nama_container_left{
+    background-color: aquamarine;
+    width: 50vw;
+    height: 80vh;
+     display: flex;
+    flex-direction: column;
+}
+
+#nikkah_nama_container_right{
+    background-color: bisque;
+    width: 50vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+
+}
